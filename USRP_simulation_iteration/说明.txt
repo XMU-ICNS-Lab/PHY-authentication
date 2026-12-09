@@ -1,0 +1,9 @@
+USRP_iteration£ºfixed indix_Alice,indix_Eve£¬order£ºdFW\IAG\FW
+USRP_iteration_ceshi£ºmodify the way of obtaining indix_Alice,indix_Eve
+data_plot£ºplot data of Alice and Eve
+get_model_IAG_2: original 
+USRP_iteration_FW£ºonly fw
+USRP_iteration_dFW£ºonly dfw
+USRP_iteration_IAG£ºonly iag
+
+picture.m£ºplot results
